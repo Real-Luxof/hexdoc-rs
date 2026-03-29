@@ -125,5 +125,4 @@ fn main() {
     for entry in categories.into_iter() {
         println!("{}: {}", entry.0, entry.1.name);
     }
-    println!("Hello, world!");
 }
