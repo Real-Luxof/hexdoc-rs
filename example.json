@@ -1,0 +1,25 @@
+{
+    "category_path": {
+        "name": "slava",
+        "icon": "minecraft:amethyst_shard",
+        "description": "brrrr",
+        "parent": "",
+        "sortnum": 0,
+        "entries": {
+            "entry_path": {
+                // ...
+                "pages": [
+                    { /* ... */ }
+                ]
+            }
+        }
+    },
+    "path/to/this": {
+        "name": "fah",
+        "icon": "minecraft:amethyst_cluster",
+        "description": "",
+        "parent": "category_path",
+        "sortnum": 0,
+        "entries": {}
+    }
+}
